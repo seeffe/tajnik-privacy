@@ -20,7 +20,7 @@
 <body>
 <main>
 <h1>Tajnik</h1>
-<p class="muted">Ostatnia aktualizacja / Last updated: 2026-11-20</p>
+<p class="muted">Ostatnia aktualizacja / Last updated: 2026-12-17</p>
 <nav><a href="#pl">Polski</a><a href="#en">English</a><a href="#uk">Українська</a><a href="#ru">Русский</a></nav>
 
 <section id="pl" lang="pl">
@@ -29,6 +29,7 @@
 <h3>Jakie dane przetwarza aplikacja</h3>
 <ul>
 <li>Operacje, kategorie, źródła, waluty, akcje, budżety, płatności cykliczne, cele, notatki, linki i załączone pliki (np. zdjęcia paragonów) — zapisywane tylko w pamięci telefonu.</li>
+<li><b>Powiadomienia banków</b> (Tajnik Pro, wersja beta; domyślnie wyłączone — działa tylko, jeśli sam to włączysz i dasz dostęp do powiadomień w ustawieniach Androida). Przed ekranem systemowym aplikacja pokazuje, co i po co czyta. Aplikacja czyta wyłącznie powiadomienia aplikacji banków i portfeli z listy w Ustawieniach (każdą możesz wyłączyć); powiadomienia innych aplikacji nie są zapisywane — aplikacja sprawdza tylko w pamięci, czy jest w nich kwota, i jeśli tak, zapamiętuje samą nazwę aplikacji, żeby zaproponować ją na liście (wyłączoną). Z powiadomienia o płatności bierze kwotę, walutę, sklep lub nadawcę, datę i końcówkę karty lub konta i tworzy wpis w telefonie. Kody, logowania i reklamy nie są zapisywane. Sam tekst powiadomienia jest przechowywany w telefonie najwyżej 90 dni (żebyś mógł sprawdzić wpis), potem zostaje tylko wpis. Nic z tego nie jest wysyłane do internetu. Wyłączysz to w każdej chwili w Ustawieniach albo w ustawieniach Androida.</li>
 <li>Kod PIN — przechowywany wyłącznie jako skrót (hash), nigdy w kopii zapasowej. Odcisk palca obsługuje system Android; aplikacja go nie widzi.</li>
 </ul>
 <h3>Co wysyłamy do internetu</h3>
@@ -38,6 +39,7 @@
 <li><b>Wyszukiwanie papieru.</b> Podpowiedzi tickerów i walut pochodzą z listy wbudowanej w aplikację i działają bez internetu. Tylko gdy naciśniesz „Szukaj w internecie”, wpisany tekst (ticker lub nazwa spółki) jest wysyłany do wyszukiwarki Yahoo Finance — nic więcej.</li>
 <li><b>Ceny kryptowalut</b> (jeśli dodasz kryptowalutę). Do CoinGecko wysyłany jest tylko identyfikator monety (np. „bitcoin”) i kod waluty (np. „PLN”). Gdy CoinGecko nie odpowiada — do Coinbase symbol monety i waluta (np. „BTC-PLN”), a w ostateczności do Yahoo Finance (np. „BTC-USD”). Bez ilości, kwot i danych osobowych.</li>
 <li><b>Wyszukiwanie kryptowaluty.</b> Popularne monety są na liście wbudowanej w aplikację i działają bez internetu. Tylko gdy naciśniesz „Szukaj w internecie”, wpisany tekst jest wysyłany do wyszukiwarki CoinGecko — nic więcej.</li>
+<li><b>Zgłoszenie „Bank odczytany źle”</b> (tylko gdy sam naciśniesz). Aplikacja otwiera Twoją aplikację pocztową z gotowym listem na tajnik.app@gmail.com: tekst powiadomienia z zamaskowanymi cyframi karty i konta, saldem i imionami oraz to, co Tajnik z niego odczytał (kwota, waluta, sklep). Widzisz cały list przed wysłaniem i wysyłasz go sam. Używamy go tylko do poprawienia rozpoznawania banków i usuwamy najpóźniej po 12 miesiącach.</li>
 <li><b>Zakup Tajnik Pro</b> odbywa się przez Google Play. Płatność i dane konta obsługuje Google zgodnie z własną polityką prywatności; my ich nie otrzymujemy. Biblioteka Google Play Billing może wysyłać do Google techniczne dane diagnostyczne związane z zakupem.</li>
 </ul>
 <h3>Kopie zapasowe</h3>
@@ -61,6 +63,7 @@
 <h3>Data the app handles</h3>
 <ul>
 <li>Transactions, categories, sources, currencies, stocks, budgets, recurring payments, goals, notes, links and attached files (e.g. receipt photos) — stored only on your phone.</li>
+<li><b>Bank notifications</b> (Tajnik Pro, beta; off by default — works only if you switch it on and grant notification access in Android settings). Before the system screen the app explains what it reads and why. The app reads only the notifications of the bank and wallet apps on the list in Settings (you can switch any of them off); notifications of other apps are not saved — the app only checks in memory whether they mention an amount and, if so, remembers just the app’s name to offer it on the list (switched off). From a payment notification it takes the amount, currency, shop or sender, date and the card or account ending, and creates an entry on the phone. Codes, logins and ads are not saved. The notification text itself is kept on the phone for at most 90 days (so you can check the entry), then only the entry stays. None of it is sent to the internet. You can switch it off any time in Settings or in Android settings.</li>
 <li>Your PIN — stored only as a hash, never in a backup. Fingerprint unlock is handled by Android; the app never sees it.</li>
 </ul>
 <h3>What goes to the internet</h3>
@@ -70,6 +73,7 @@
 <li><b>Finding a share.</b> Ticker and currency hints come from a list built into the app and work offline. Only when you tap "Find online" is the text you typed (a ticker or a company name) sent to Yahoo Finance's search — nothing else.</li>
 <li><b>Crypto prices</b> (if you add a coin). Only the coin's id (e.g. "bitcoin") and a currency code (e.g. "PLN") are sent to CoinGecko. If CoinGecko does not answer, the coin symbol and currency (e.g. "BTC-PLN") go to Coinbase, and as a last resort to Yahoo Finance (e.g. "BTC-USD"). No quantities, amounts or personal data.</li>
 <li><b>Finding a coin.</b> Popular coins are in a list built into the app and work offline. Only when you tap "Find online" is the text you typed sent to CoinGecko's search — nothing else.</li>
+<li><b>“Bank read wrong” report</b> (only when you tap it). The app opens your e-mail app with a ready message to tajnik.app@gmail.com: the notification text with card and account digits, balance and names masked, and what Tajnik read from it (amount, currency, shop). You see the whole message before sending and send it yourself. We use it only to improve bank recognition and delete it within 12 months at the latest.</li>
 <li><b>Buying Tajnik Pro</b> goes through Google Play. Google handles the payment and your account under its own privacy policy; we do not receive this data. The Google Play Billing library may send technical diagnostics about the purchase to Google.</li>
 </ul>
 <h3>Backups</h3>
@@ -93,6 +97,7 @@
 <h3>Які дані обробляє застосунок</h3>
 <ul>
 <li>Операції, категорії, джерела, валюти, акції, бюджети, регулярні платежі, цілі, нотатки, посилання й прикріплені файли (наприклад, фото чеків) — зберігаються лише в пам'яті телефона.</li>
+<li><b>Сповіщення банків</b> (Tajnik Pro, бета; за замовчуванням вимкнено — працює, лише якщо ти сам увімкнеш і дозволиш доступ до сповіщень у налаштуваннях Android). Перед системним екраном застосунок пояснює, що і навіщо читає. Застосунок читає тільки сповіщення застосунків банків і гаманців зі списку в Налаштуваннях (будь-який можна вимкнути); сповіщення інших застосунків не зберігаються — застосунок лише перевіряє в пам’яті, чи є в них сума, і якщо так, запам’ятовує тільки назву застосунку, щоб запропонувати його в списку (вимкненим). Зі сповіщення про оплату бере суму, валюту, магазин або відправника, дату й кінцівку картки чи рахунку та створює запис на телефоні. Коди, входи й реклама не зберігаються. Сам текст сповіщення зберігається на телефоні не довше 90 днів (щоб ти міг перевірити запис), далі лишається тільки запис. Нічого з цього не надсилається в інтернет. Вимкнути можна будь-коли в Налаштуваннях або в налаштуваннях Android.</li>
 <li>PIN-код — лише у вигляді хешу, ніколи не потрапляє в копію. Відбиток пальця обробляє Android; застосунок його не бачить.</li>
 </ul>
 <h3>Що надсилається в інтернет</h3>
@@ -102,6 +107,7 @@
 <li><b>Пошук папера.</b> Підказки тикерів і валют беруться зі списку, вбудованого в застосунок, і працюють без інтернету. Лише коли натиснеш «Знайти в інтернеті», введений текст (тикер або назва компанії) надсилається до пошуку Yahoo Finance — більше нічого.</li>
 <li><b>Ціни криптовалют</b> (якщо додаси монету). До CoinGecko надсилається лише ідентифікатор монети (напр. «bitcoin») і код валюти (напр. «PLN»). Якщо CoinGecko не відповідає — до Coinbase символ монети й валюта (напр. «BTC-PLN»), а в крайньому разі до Yahoo Finance (напр. «BTC-USD»). Без кількості, сум і особистих даних.</li>
 <li><b>Пошук криптовалюти.</b> Популярні монети є у списку, вбудованому в застосунок, і працюють без інтернету. Лише коли натиснеш «Знайти в інтернеті», введений текст надсилається до пошуку CoinGecko — більше нічого.</li>
+<li><b>Повідомлення «Банк зрозуміло неправильно»</b> (лише коли ти сам натиснеш). Застосунок відкриває твою пошту з готовим листом на tajnik.app@gmail.com: текст сповіщення, де цифри картки й рахунку, залишок та імена приховані, і те, що Tajnik з нього зрозумів (сума, валюта, магазин). Ти бачиш увесь лист перед відправкою і надсилаєш його сам. Ми використовуємо його лише для покращення розпізнавання банків і видаляємо не пізніше ніж через 12 місяців.</li>
 <li><b>Покупка Tajnik Pro</b> — через Google Play. Оплату й обліковий запис обробляє Google за своєю політикою; ми цих даних не отримуємо. Бібліотека Google Play Billing може надсилати Google технічну діагностику покупки.</li>
 </ul>
 <h3>Резервні копії</h3>
@@ -125,6 +131,7 @@
 <h3>Какие данные обрабатывает приложение</h3>
 <ul>
 <li>Операции, категории, источники, валюты, акции, бюджеты, регулярные платежи, цели, заметки, ссылки и прикреплённые файлы (например, фото чеков) — хранятся только в памяти телефона.</li>
+<li><b>Уведомления банков</b> (Tajnik Pro, бета; по умолчанию выключено — работает, только если ты сам включишь и разрешишь доступ к уведомлениям в настройках Android). Перед системным экраном приложение объясняет, что и зачем читает. Приложение читает только уведомления приложений банков и кошельков из списка в Настройках (любое можно выключить); уведомления других приложений не сохраняются — приложение только проверяет в памяти, есть ли в них сумма, и если да, запоминает лишь название приложения, чтобы предложить его в списке (выключенным). Из уведомления об оплате берёт сумму, валюту, магазин или отправителя, дату и последние цифры карты или счёта и создаёт запись на телефоне. Коды, входы и реклама не сохраняются. Сам текст уведомления хранится на телефоне не дольше 90 дней (чтобы ты мог проверить запись), дальше остаётся только запись. Ничего из этого не отправляется в интернет. Выключить можно в любой момент в Настройках или в настройках Android.</li>
 <li>PIN-код — только в виде хеша, никогда не попадает в копию. Отпечаток пальца обрабатывает Android; приложение его не видит.</li>
 </ul>
 <h3>Что отправляется в интернет</h3>
@@ -134,6 +141,7 @@
 <li><b>Поиск бумаги.</b> Подсказки тикеров и валют берутся из списка, встроенного в приложение, и работают без интернета. Только когда нажмёшь «Найти в интернете», введённый текст (тикер или название компании) отправляется в поиск Yahoo Finance — больше ничего.</li>
 <li><b>Цены криптовалют</b> (если добавишь монету). В CoinGecko отправляется только идентификатор монеты (напр. «bitcoin») и код валюты (напр. «PLN»). Если CoinGecko не отвечает — в Coinbase символ монеты и валюта (напр. «BTC-PLN»), а в крайнем случае в Yahoo Finance (напр. «BTC-USD»). Без количества, сумм и личных данных.</li>
 <li><b>Поиск криптовалюты.</b> Популярные монеты есть в списке, встроенном в приложение, и работают без интернета. Только когда нажмёшь «Найти в интернете», введённый текст отправляется в поиск CoinGecko — больше ничего.</li>
+<li><b>Сообщение «Банк понят неверно»</b> (только когда ты сам нажмёшь). Приложение открывает твою почту с готовым письмом на tajnik.app@gmail.com: текст уведомления, где цифры карты и счёта, остаток и имена скрыты, и то, что Tajnik из него понял (сумма, валюта, магазин). Ты видишь всё письмо перед отправкой и отправляешь его сам. Мы используем его только чтобы улучшить распознавание банков и удаляем не позже чем через 12 месяцев.</li>
 <li><b>Покупка Tajnik Pro</b> — через Google Play. Оплату и аккаунт обрабатывает Google по своей политике; мы этих данных не получаем. Библиотека Google Play Billing может отправлять в Google техническую диагностику покупки.</li>
 </ul>
 <h3>Резервные копии</h3>
